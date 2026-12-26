@@ -1,0 +1,51 @@
+print("WELCOME TO LANGUAGE LEARNING APP")
+words = {
+    "Apple": "ఆపిల్",
+    "Book": "పుస్తకం",
+    "Water": "నీరు",
+    "School": "పాఠశాల",
+    "Friend": "స్నేహితుడు"
+}
+score = 0
+print("\nLearn English Words and Their Telugu Meanings")
+for word, meaning in words.items():
+    print("\nWord:", word)
+    answer = input("Enter Telugu meaning: ")
+    if answer.strip() == meaning:
+        print("Correct Answer!")
+        score += 1
+    else:
+        print("Correct Meaning:", meaning)
+print("\nQuiz Completed!")
+print("Your Score:", score, "/", len(words))
+print("Thank you for using the app!")
+
+OUTPUT:
+WELCOME TO LANGUAGE LEARNING APP
+
+Learn English Words and Their Telugu Meanings
+
+Word: Apple
+Enter Telugu meaning: ఆపిల్
+Correct Answer!
+
+Word: Book
+Enter Telugu meaning: పుస్తకం
+Correct Answer!
+
+Word: Water
+Enter Telugu meaning: నీరు
+Correct Answer!
+
+Word: School
+Enter Telugu meaning: పాఠశాల
+Correct Answer!
+
+Word: Friend
+Enter Telugu meaning: స్నేహితుడు
+Correct Answer!
+
+Quiz Completed!
+Your Score: 5 / 5
+
+Thank you for using the app!
